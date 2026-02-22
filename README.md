@@ -2,7 +2,7 @@
 
 An AI-driven real-time patient queue management system with smart priority assignment and appointment optimization.
 
-![Platform Features](https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=1200&h=400&fit=crop)
+![Platform Features]
 
 ## 🌟 Features
 
